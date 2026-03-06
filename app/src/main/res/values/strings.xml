@@ -1,0 +1,22 @@
+<resources>
+
+    <string name="wallet">Wallet</string>
+    <string name="_20_000_00">₱ 20,000.00</string>
+    <string name="wallet_balance">Wallet balance</string>
+    <string name="cash_in">Cash In</string>
+    <string name="james">james#</string>
+    <string name="send">Send</string>
+    <string name="bank_transfer">Bank Transfer</string>
+    <string name="raffle_promo">raffle promo</string>
+    <string name="cripto">cripto</string>
+    <string name="refer_and_earn">refer and earn</string>
+
+    <string name="bills">Bills</string>
+    <string name="shooping">shooping</string>
+    <string name="more">more</string>
+    <string name="show_my_qr">Show My QR</string>
+    <string name="savings">Savings</string>
+    <string name="credit">Credit</string>
+    <string name="loans">Loans</string>
+    <string name="cards">Cards</string>
+</resources>
